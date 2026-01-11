@@ -1,0 +1,11 @@
+Dataset url: https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/crop-acreage-data
+
+Questions for exploration:
+
+- How do US farmers utilize their land (e.g. crops, etc.)? How does this differ by State?
+- Does acreage amount, usage, etc. change year-over-year (and why)?
+- How many crop claims (crop insurance) are made against this land over time (and why) - failed crops?
+- How do economic factors compare to the usage of land (e.g. changes in crops planted over time, by State)?
+- How does crop success/failure and economic factors impact US food access for low income areas (e.g. counties)? This analysis may be for one specific State (I found data specific to KY) - or at a macro level for the US.
+
+-- Qualifier: I know that this is a lot - I have found data sets that can be used for all of these questions against the core set linked in the prior question. I will narrow it down over time based on how the datasets come together.
